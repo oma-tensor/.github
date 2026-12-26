@@ -5,4 +5,4 @@
 **Türkçe için açık kaynak yapay zekâ üzerine çalışan bir laboratuvar.** Hedefimiz, spesifik görevlerde kurumsal ve akademik projelerde kullanışlı ve verimli Türkçe modeller ve araçlar yayımlamak.
 
 
-*oma tensor is an independent lab working on open-source AI for Turkish.*
+*oma Tensor AI Lab is an independent lab working on open-source AI for Turkish.*
