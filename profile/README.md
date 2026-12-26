@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/oma-ai-lab/.github/main/profile/oma.gif" width="100%" alt="OMA AI Lab: O, M ve A harfleri üst üste gelip logodaki piksel adamı oluşturuyor. Adam laboratuvarda tek başına iki masa ile bir raf arasında dolaşıyor: model eğit, ölç, yayımla."></p>
+<p align="center"><img src="https://raw.githubusercontent.com/oma-ai-lab/.github/main/profile/oma.gif" width="100%" alt="Ekrana torch.tensor([[[1]]]) yazılıyor, sonra torch silinip yerine oma geliyor. Köşeli ayraçlar büyüyor ve içindeki 1, üst üste O, M ve A harflerinden oluşan piksel adama dönüşüyor."></p>
 
 # OMA AI Lab
 
